@@ -1,0 +1,15 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> repoguard-web@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.7 /workspace/scratch/47296a6ac071/repoguard-ai/apps/web
+
+ ✓ components/ui.test.tsx (2 tests) 31ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed (2)
+   Start at  12:39:42
+   Duration  784ms (transform 44ms, setup 0ms, collect 157ms, tests 31ms, environment 339ms, prepare 69ms)
+

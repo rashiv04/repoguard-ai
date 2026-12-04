@@ -1,0 +1,2 @@
+# Fully resolved versions used in this build, including scanner dependencies.
+-r requirements.lock

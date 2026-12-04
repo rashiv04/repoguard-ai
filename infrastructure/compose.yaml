@@ -1,0 +1,3 @@
+# Canonical configuration lives at repository root so the documented command works.
+include:
+  - path: ../compose.yaml

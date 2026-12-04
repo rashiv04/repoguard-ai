@@ -1,0 +1,5 @@
+PASS: production Next.js HTML, FastAPI HTTP health, and Next.js-to-FastAPI proxy.
+PASS: Alembic upgrade, downgrade, upgrade against disposable SQLite database.
+PASS: PostgreSQL DDL compilation for all model tables (no PostgreSQL server).
+PASS: Compose YAML parsing, six services, no privileged flag, worker excludes AI_API_KEY.
+PASS: Playwright discovered two tests (browser execution not performed).
